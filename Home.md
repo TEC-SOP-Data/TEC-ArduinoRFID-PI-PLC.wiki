@@ -6,7 +6,10 @@ Projekt beskrivelse
 
 I samarbejde med automatik afdelingen skal der udvikles et system, som gør det muligt og vide hvor de forskellige vogne befinder sig på transportbåndet.
 
-**Løsning**
+
+
+Løsning
+-------
 En skanner station der vedbrug af arduino / RFID skannere, kan skanne de individuelle vogne når de køre forbi. Skanner stationen sender data'en til en Raspberry PI der er forbundet til PLC'en.
 
 Automatik afdelingen har bedt om 3 stationer, med mulighed for at skalere op. Derfor er der indkøbt ind til 4 stationer til en start.
