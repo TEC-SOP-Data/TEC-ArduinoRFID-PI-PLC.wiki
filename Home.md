@@ -34,4 +34,3 @@ Transportbånd skematik
 
 ![](https://github.com/Denpas404/TEC-ArduinoRFID-PI-PLC/blob/main/Skematik.png)
 
-Samt forklaring.
