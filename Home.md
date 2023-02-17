@@ -2,7 +2,7 @@
 
 Projekt status og beskrivelse
 ===================
-### [Projekt status oversigt](https://github.com/users/Denpas404/projects/5/views/1)
+### [Status oversigt](https://github.com/users/Denpas404/projects/5/views/1)
 <br />
 <br />
 
