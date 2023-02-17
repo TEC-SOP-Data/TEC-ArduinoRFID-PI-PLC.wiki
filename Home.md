@@ -1,7 +1,11 @@
 
 
-Projekt beskrivelse
+Projekt status og beskrivelse
 ===================
+[Projekt status oversigt](https://github.com/users/Denpas404/projects/5/views/1)
+<br />
+<br />
+
 I samarbejde med automatik afdelingen skal der udvikles et system, som gør det muligt og vide hvor de forskellige vogne befinder sig på transportbåndet. <br />
 <br />
 
