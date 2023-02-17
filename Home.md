@@ -32,6 +32,6 @@ Hver stationen består af:
 Transportbånd skematik 
 ======================
 
-**SKEMATIK AF BÅNDET HER**
+![](https://github.com/Denpas404/TEC-ArduinoRFID-PI-PLC/blob/main/Skematik.png)
 
 Samt forklaring.
