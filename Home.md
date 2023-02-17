@@ -4,11 +4,9 @@ Projekt status og beskrivelse
 ===================
 ### [Status oversigt](https://github.com/users/Denpas404/projects/5/views/1)
 <br />
-<br />
 
 I samarbejde med automatik afdelingen skal der udvikles et system, som gør det muligt og vide hvor de forskellige vogne befinder sig på transportbåndet. <br />
 <br />
-
 
 
 Løsning
@@ -25,6 +23,8 @@ Hver stationen består af:
 * 1 Breadboard.
 * 1 Strøm forsyning.
 
+_Desuden er der købt ethernet modul til hver station. Hvis wifi modulet ikke er den rette løsning._
+<br />
 **BILLEDE AF STATION HER**
 <br />
 <br />
