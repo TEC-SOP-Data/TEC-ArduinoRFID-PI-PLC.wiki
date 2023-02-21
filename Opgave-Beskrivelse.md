@@ -9,3 +9,8 @@ Der er 3 stationer som alle skal have en RFID scanner. Desuden skal der være mu
 
 # Løsningsforslag
 For at løse dette projekt, har vi valgt at tilkoble RFID scannerene en Arduino og et wifi-modul/ethernet shield, som skal kommuniker med en raspberry pi. Raspberry pi'en skal derefter kommunikere med PLC'en. Dette sker formegentlig igennem en webserver, som sender POST requests til at PLC'en.
+
+Wifi-Modul: esp-01 8266
+Arduino: Arduino Uno
+Ethernet Shield: Arduino W5100 Ethernet Shield R3
+Raspberry Pi: Raspberry Pi
