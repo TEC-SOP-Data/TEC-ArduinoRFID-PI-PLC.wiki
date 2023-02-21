@@ -13,4 +13,4 @@ For at løse dette projekt, har vi valgt at tilkoble RFID scannerene en Arduino 
 Wifi-Modul: esp-01 8266
 Arduino: Arduino Uno
 Ethernet Shield: Arduino W5100 Ethernet Shield R3
-Raspberry Pi: Raspberry Pi
+Raspberry Pi: Raspberry Pi 4
