@@ -7,3 +7,5 @@ AT Command til at skifte baudrate:
 AT+UART_DEF=9600,8,1,0,0
 
 Her sættes baudraten til 9600 da dette er en mere stabil hastighed for Arduinoen
+
+Standard baudraten for Wifi-modulerne er på 115200, og man skal her indstille sin serial monitor i Arduino IDE til dette for at kunne se AT response fra Wifi-modulet. Efter man har skiftet baudraten skal man så igen indstille serial monitor til at kigge på 9600 baud rate.
