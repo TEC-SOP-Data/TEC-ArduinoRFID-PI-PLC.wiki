@@ -19,7 +19,8 @@ Her sættes baudraten til 9600 da dette er en mere stabil hastighed for Arduinoe
 
 Standard baudraten for Wifi-modulerne er på 115200, og man skal her indstille sin serial monitor i Arduino IDE til dette for at kunne se AT response fra Wifi-modulet. Efter man har skiftet baudraten skal man så igen indstille serial monitor til at kigge på 9600 baud rate.
 
-
+Her ses koden som anvendes på Arduinoen til at kommunikere med web serveren på Raspberry Pien.
+(Husk at ændre {Host Ip Address} til raspberry pi'ens IP adresse hvis en ny arduino skal konfigureres.)
 ~~~
 #include <SoftwareSerial.h>
 #include <SPI.h>
