@@ -68,12 +68,12 @@ void loop() {
 }
 
 void sendHTTP(String cartID){
-  if(!sendATCommand("AT+CIPSTART=0,\"TCP\",\"10.42.0.1\",3000",3000,"CONNECT")){
+  if(!sendATCommand("AT+CIPSTART=0,\"TCP\",\"{Host Ip Address}\",3000",3000,"CONNECT")){
     Serial.println("Failed to connect to master");
     return;
   }
 
-  String cmd = "GET /"+String(stationID)+"/"+String(cartID)+" HTTP/1.1\r\nHost: 10.42.0.1\r\n\r\n";
+  String cmd = "GET /"+String(stationID)+"/"+String(cartID)+" HTTP/1.1\r\nHost: {Host Ip Address}\r\n\r\n";
 
   sendATCommand("AT+CIPSEND=0,"+String(cmd.length()),5000,">");
   sendATCommand(cmd,5000,"true");
