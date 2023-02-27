@@ -4,7 +4,7 @@ Her ses vores opsætning af Arduinoen forbundet til RFID sensoren. Udover RFID s
 
 Wifi-Modul og Programmerings Adapter
 ![](https://github.com/Denpas404/TEC-ArduinoRFID-PI-PLC/blob/main/ESP8266%20Flasher.png)
-
+På billedet ses 2 moduler, her repræsentere det øverste modul programmerings adapteren og det nederste wifi-modulet.
 
 
 Her skal der evt en blok code til arduino koden
