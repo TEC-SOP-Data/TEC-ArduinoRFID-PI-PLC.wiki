@@ -57,7 +57,7 @@ void setup() {
 
   sendATCommand("AT+RST",1000,"OK");
   sendATCommand("AT+CWMODE=1",1000,"OK");
-  sendATCommand("AT+CWJAP=\"Test\",\"test1234\"",10000,"WIFI CONNECTED");
+  sendATCommand("AT+CWJAP=\"{Network Name}\",\"{Network Password}\"",10000,"WIFI CONNECTED");
   sendATCommand("AT+CIPMUX=1",5000,"asdasdas");
 }
 
