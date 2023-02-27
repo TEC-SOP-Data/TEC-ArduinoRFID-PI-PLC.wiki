@@ -1,4 +1,6 @@
 ![Arduino Circuitboard](https://github.com/Denpas404/TEC-ArduinoRFID-PI-PLC/blob/main/RFID%20Circuit.PNG)
+Her ses vores opsætning af Arduinoen forbundet til RFID sensoren. Udover RFID sensoren skal Arduinoen også forbindes til Wifi-Modulet.
+
 
 
 Her skal der evt en blok code til arduino koden
