@@ -27,7 +27,7 @@ Her ses koden som anvendes på Arduinoen til at kommunikere med web serveren på
 Husk at ændre {Host Ip Address} til raspberry pi'ens IP adresse hvis en ny arduino skal konfigureres. Derudover skal {Network Name} og {Network Password} også ændres.
 
 
-~~~
+~~~cpp
 #include <SoftwareSerial.h>
 #include <SPI.h>
 #include <MFRC522.h>
