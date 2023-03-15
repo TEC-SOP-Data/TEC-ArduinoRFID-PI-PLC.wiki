@@ -1,6 +1,6 @@
 Evt en blok code til opsætning af pi'en
 
-~~~
+```
 import express from 'express'
 import snap7 from 'node-snap7'
 
@@ -53,4 +53,4 @@ app.get('/:station/:vehicleId', (req, res) => {
 app.listen(port, () => {
     console.log('Example app on port:' + port)
 })
-~~~
+```
