@@ -7,7 +7,6 @@ Wifi-Modul og Programmerings Adapter
 På billedet ses 2 moduler, her repræsentere det øverste modul programmerings adapteren og det nederste wifi-modulet.
 
 
-Her skal der evt en blok code til arduino koden
 
 [Github Repo til esp01 2866 firmware](https://github.com/binaryupdates/esp01-firmware)
 
@@ -22,8 +21,9 @@ Standard baudraten for Wifi-modulerne er på 115200, og man skal her indstille s
 
 
 
-Her ses koden som anvendes på Arduinoen til at kommunikere med web serveren på Raspberry Pien.
+Her ses koden som anvendes på Arduinoen til at kommunikere med web serveren på Raspberry Pi'en.
 
+Hvis arduinoen skal kommunikere med et andet netværk end hvad der er beskrevet nedenunder, skal der manuelt sættes wifissid, wifipassword, webserver ip og port. 
 Husk at ændre {Host Ip Address} til raspberry pi'ens IP adresse hvis en ny arduino skal konfigureres. Derudover skal {Network Name} og {Network Password} også ændres.
 
 
