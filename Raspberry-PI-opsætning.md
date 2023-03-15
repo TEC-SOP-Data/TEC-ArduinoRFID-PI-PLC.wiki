@@ -1,6 +1,6 @@
 Evt en blok code til opsætning af pi'en
 
-```
+```typescript
 import express from 'express'
 import snap7 from 'node-snap7'
 
@@ -54,4 +54,4 @@ app.listen(port, () => {
     console.log('Example app on port:' + port)
 })
 
-```typescript
+```
