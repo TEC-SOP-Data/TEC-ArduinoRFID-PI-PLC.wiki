@@ -53,4 +53,4 @@ app.get('/:station/:vehicleId', (req, res) => {
 app.listen(port, () => {
     console.log('Example app on port:' + port)
 })
-```
+```typescript
