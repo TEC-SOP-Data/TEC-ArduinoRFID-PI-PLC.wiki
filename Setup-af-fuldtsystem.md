@@ -7,7 +7,12 @@
 3. Rediger den øverste [(Eksempel)](#Arduino) del af Arduino koden til at matche med de rigtige værdier for de forskelige dele
 4. Upload koden med Arduino IDE til Arduino'en [GUIDE](https://support.arduino.cc/hc/en-us/articles/4733418441116-Upload-a-sketch-in-Arduino-IDE)
 ### Raspberry PI
-1.
+5. Tjek om nodejs er installeret ved at køre `node -v` i en terminal hvis du får et versions nummer tilbage er det installeret eller så kør `sudo apt update` og derefter `sudo apt install nodejs`
+6. Installer pnpm ved at skrive `npm install -g pnpm`
+7. Åben nu en terminal i mappen hvor src mappen og package.json ligger
+8. Kør nu `pnpm install --prod`
+9. Rediger den øverste [Eksempel](#Raspberry) del af Raspberry Pi koden så den passer med de rigtige værdier det er også her man ville kunne tilføje flere rfid tags
+10. Derefter kør `pnpm build:start` det her vil bygge koden og derefter køre den
 
 
 
@@ -29,4 +34,28 @@
 // DO NOT CHANGE ANYTHING BELOW THIS LINE
 // IF YOU DO NOT KNOW WHAT YOU ARE DOING
 // --------------------------------------
+```
+
+## Raspberry
+```typescript
+// -----------------------------
+// DO NOT EDIT ABOVE THIS LINE
+
+// This object maps the RFID tag of a vehicle to its corresponding number
+const vehicleTag: { [key: string]: number } = {
+    // To add a new vehicle, add a new line with the following format:
+    // "TagUID": VehicleNumber
+    "e067eb19":  9
+}
+
+// The port number for the web server
+const WebServerPort = 3000
+
+// The IP address of the PLC
+const PLCIP = "192.168.0.1"
+
+// The number of the Datablock in the PLC
+const DBNumber = 1
+// DO NOT EDIT BELOW THIS LINE
+// --------------------------
 ```
