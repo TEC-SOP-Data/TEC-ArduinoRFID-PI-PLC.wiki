@@ -1,12 +1,13 @@
 # Sådan sættes det fulde system op
 
 ## Step by Step
-
 1. Hent koden til **Raspberry PI** og **Arduinoen** ned fra dette repository
+### Arduino
 2. Opsæt en Arduino efter elektronik opsætnings guide `TODO Link til Arduino elektronik opsætning`
 3. Rediger den øverste [(Eksempel)](#Arduino) del af Arduino koden til at matche med de rigtige værdier for de forskelige dele
 4. Upload koden med Arduino IDE til Arduino'en [GUIDE](https://support.arduino.cc/hc/en-us/articles/4733418441116-Upload-a-sketch-in-Arduino-IDE)
-5.
+### Raspberry PI
+1.
 
 
 
