@@ -16,13 +16,24 @@
 
 ### Tilføj nye RFID kort til systemet.
 > Dette skal foregå på selve raspberry pi'en
-1. Åben terminal og gå til /home/admin/Desktop/snap7+ ```cd /home/admin/Desktop/snap7+ ```
+1. Åben terminal og gå til /home/admin/Desktop/snap7+web ```cd /home/admin/Desktop/snap7+web ```
 2. åben visual studio code i denne mappe ```code .```
 3. åben en terminal inde i visual studio code og start derefter webserveren med denne commando: ``` pnpm start ```
-4. I index.ts filen, find det sted hvor der er defineret en række RFID kort. disse fremgår som en tekst streng efterfuldt af et tal. ``` '1r8hg1rsghewu7', 3 ``` (dette er et eksempel og ikke et rigtigt kort)
-strengen : '1r8hg1rsghewu7' er kortets ID og tallet er den integer vi sender til plc'en for at beskrive hvilket kort det er.
+4. I index.ts filen, find det sted hvor der er defineret en række RFID kort. disse fremgår som en tekst streng efterfuldt af et tal.
+
+```
+// This object maps the RFID tag of a vehicle to its corresponding number
+const vehicleTag: { [key: string]: number } = {
+    // To add a new vehicle, add a new line with the following format:
+    // "TagUID": VehicleNumber
+    "e067eb19":  9,
+    "e951ao51": 10,
+}
+```
+
+strengen : "e951ao51" er kortets ID og tallet er den integer vi sender til plc'en for at beskrive hvilket kort det er.
 5. Scan det nye kort på en arduino station der er sat op. du vil nu kunne se noget tekst i terminalen inde i visual stuido code.
-6. Kopier teksten i visual studio code's terminal der representere korters id eg. ``` '1r8hg1rsghewu7' ```. og sæt det ind sammen med de andre id'er og tal. skriv desuden et tal efter ID'et separeret med et komma. tallet skal være det næste tal i rækken, så hvis der allerede er 4 kort oprettet med tallene 1, 2, 3, 4. skal det næste tal være 5.
+6. Kopier teksten i visual studio code's terminal der representere korters id eg. ``` "e951ao51" ```. og sæt det ind sammen med de andre id'er og tal. skriv desuden et tal efter ID'et separeret med et komma. tallet skal være det næste tal i rækken, så hvis der allerede er 4 kort oprettet med tallene 1, 2, 3, 4. skal det næste tal være 5.
 7. Gem ændringerne i index.ts (tryk ctrl + s).
 8. nu burde det nye kort være registreret. (genstart evt. raspberry pi og arduino'erne hvis det ikke virker).
 
