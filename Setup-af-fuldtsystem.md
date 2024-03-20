@@ -35,7 +35,19 @@ strengen : "e951ao51" er kortets ID og tallet er den integer vi sender til plc'e
 
 5. Scan det nye kort på en arduino station der er sat op. du vil nu kunne se noget tekst i terminalen inde i visual stuido code.
 
-6. Kopier teksten i visual studio code's terminal der representere korters id eg. ``` "e951ao51" ```. og sæt det ind sammen med de andre id'er og tal. skriv desuden et tal efter ID'et separeret med et komma. tallet skal være det næste tal i rækken, så hvis der allerede er 4 kort oprettet med tallene 1, 3, 4. skal det næste tal være 5.
+6. Kopier teksten i visual studio code's terminal der representere korters id eg. ``` "e951ao51" ```. og sæt det ind sammen med de andre id'er og tal. skriv desuden et tal efter ID'et separeret med kolon. tallet skal være det næste tal i rækken, så hvis der allerede er 4 kort oprettet med tallene 1, 3, 4. skal det næste tal være 5.
+eksempel på indsat data:
+
+```
+// This object maps the RFID tag of a vehicle to its corresponding number
+const vehicleTag: { [key: string]: number } = {
+    // To add a new vehicle, add a new line with the following format:
+    // "TagUID": VehicleNumber
+    "e067eb19":  9,
+    "e951ao51": 10,
+    "a29ta591": 11, // newly inserted data to the left
+}
+```
 
 7. Gem ændringerne i index.ts (tryk ctrl + s).
 
