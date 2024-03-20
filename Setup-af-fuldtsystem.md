@@ -6,6 +6,7 @@
 1. Opret en datablock i plc'en og **husk** dens id skal bruges senere
 1. Opret et unit row I datablock'en pr station hvor dens offset svare til `((stationId-1)*2)` så station 1 vil ha offseted 0 da `(1-1)*2=0`
 ### Raspberry PI
+> Dette skal foregå på selve raspberry pi'en.
 1. Tjek om nodejs er installeret ved at køre `node -v` i en terminal hvis du får et versions nummer tilbage er det installeret eller så kør `sudo apt update` og derefter `sudo apt install nodejs`
 1. Installer pnpm ved at skrive `npm install -g pnpm`
 1. Åben nu en terminal i mappen hvor src mappen og package.json ligger
